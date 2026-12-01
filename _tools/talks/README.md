@@ -2,7 +2,7 @@
 
 Werkzeuge, mit denen die Folien unter `talks/` entstanden sind. Der Ordner beginnt mit `_`, deshalb veröffentlicht GitHub Pages ihn nicht.
 
-Alle fünf Talks sind **native Nachbauten** (C): Text bleibt Text (scharf in jeder Größe, durchsuchbar), Formeln werden zu Vektorgrafik, Abbildungen zu SVG-Ebenen, Builds zu Fragmenten. Dazu kommen Web-Elemente: interaktive Figuren und Live-Applets statt Bildschirmaufnahmen. Die **Bild-Decks** (A, B) sind der schnellere Weg, wenn es nur um eine Online-Kopie geht: Jede Folie und jeder Build-Schritt wird dabei ein Bild. Die Originale (`.key`, Exporte) werden nie verändert, alle Exporte entstehen aus einer Kopie.
+Alle sechs Talks sind **native Nachbauten** (C): Text bleibt Text (scharf in jeder Größe, durchsuchbar), Formeln werden zu Vektorgrafik, Abbildungen zu SVG-Ebenen, Builds zu Fragmenten. Dazu kommen Web-Elemente: interaktive Figuren und Live-Applets statt Bildschirmaufnahmen. Die **Bild-Decks** (A, B) sind der schnellere Weg, wenn es nur um eine Online-Kopie geht: Jede Folie und jeder Build-Schritt wird dabei ein Bild. Die Originale (`.key`, Exporte) werden nie verändert, alle Exporte entstehen aus einer Kopie.
 
 Benötigt: Google Chrome, Node ≥ 22, Python 3 mit `pikepdf`, `numpy` und `Pillow`, `ffmpeg`, `cwebp` (libwebp), poppler (`pdftoppm`, `pdftocairo`, `pdfinfo`), Ghostscript (`gs`).
 
@@ -53,7 +53,7 @@ MathJax setzt die Formeln beim Bauen als SVG. Die fertige Seite lädt deshalb we
 - `<iframe class="clip applet" data-applet="../applets/…">` ist ein Live-Applet. Es wird nur geladen, solange seine Folie zu sehen ist.
 - `<script>`-Blöcke laufen nach dem Start von reveal.js (z. B. die verschiebbare Figur im DGS-Talk).
 
-### Automatisch aus Keynote (Talks `is`, `mxi`, `thesis`, `tmi`)
+### Automatisch aus Keynote (Talks `is`, `mxi`, `thesis`, `tmi`, `csl`)
 
 1. Eine Kopie der `.key` als PDF exportieren (Keynote, *Exportieren → PDF*, oder per AppleScript `export document … as PDF`), außerdem den HTML-Export aufnehmen (A, Schritte 1–2).
 2. Konvertieren:

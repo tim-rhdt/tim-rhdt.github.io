@@ -1,0 +1,182 @@
+<!-- deck {
+  "slug": "configuration-spaces-of-loci",
+  "title": "Configuration Spaces of Loci",
+  "event": "Oberseminar Geometry & Topology, TUM",
+  "date": "November 2026",
+  "styles": {
+    "b116t20": ["hn", 116.0, 700, false, -0.02],
+    "b50": ["hn", 50.0, 700, false],
+    "b50t20": ["hn", 50.0, 700, false, -0.02],
+    "b85": ["hn", 85.0, 700, false],
+    "b85t20": ["hn", 85.0, 700, false, -0.02],
+    "eq": ["hn", 0, 400, false],
+    "l48": ["hn", 48.0, 300, false],
+    "l50": ["hn", 50.0, 300, false],
+    "l50t20": ["hn", 50.0, 300, false, -0.02],
+    "l50t40": ["hn", 50.0, 300, false, -0.04],
+    "r34_1": ["hn", 34.08, 400, false],
+    "r48": ["hn", 48.0, 400, false],
+    "ri48": ["hn", 48.0, 400, true]
+  },
+  "css": ""
+} -->
+<!--
+  Source of talks/configuration-spaces-of-loci/ (build: node build.mjs csl.src.html ../../..).
+  Generated from the Keynote file by extract.py/writesrc.py, then edited by hand.
+  Lines: class = style (see "styles"), data-x / data-y = left edge and baseline in 1920×1080 slide
+  coordinates, data-m = size of the formulas in the line. Figures: fig/sNN-K.svg = what appears at build step K.
+-->
+
+<section aria-label="Configuration Spaces of Loci">
+  <div class="stage" style="background:#fbfcfb">
+    <p class="ln b116t20" data-x="99" data-y="912">Configuration Spaces of Loci</p>
+    <img class="layer" data-src="fig/s01-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="Introduction">
+  <div class="stage">
+    <p class="ln b116t20" data-x="99" data-y="762">Introduction</p>
+  </div>
+</section>
+
+<section aria-label="Locus Curves">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">Locus Curves</p>
+    <p class="ln l48" data-x="99" data-y="302">A semi-free element, the <i>mover</i>, runs along its track (line or circle).</p>
+    <p class="ln l48" data-x="99" data-y="370">A <i>locus </i>is the path of a dependent point, the <i>tracer</i>.</p>
+    <p class="ln b50t20" data-x="99" data-y="516">Examples (in Cinderella)</p>
+    <p class="ln b50" data-x="99" data-y="589">•</p>
+    <p class="ln l50t20" data-x="149" data-y="589">Variants of the four bar linkage.</p>
+    <p class="ln b50" data-x="99" data-y="661">•</p>
+    <p class="ln l50t20" data-x="149" data-y="660">Other linkages.</p>
+    <p class="ln b50" data-x="99" data-y="732">•</p>
+    <p class="ln l50t20" data-x="149" data-y="732">Conchoids/Limaçon/Cardioid.</p>
+    <p class="ln b50" data-x="99" data-y="804">•</p>
+    <p class="ln l50t20" data-x="149" data-y="804">Splines.</p>
+    <img class="layer" data-src="fig/s03-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="Animation of Locus Curves">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">Animation of Locus Curves</p>
+    <p class="ln b50t20" data-x="99" data-y="429">Problem</p>
+    <p class="ln l50t20" data-x="99" data-y="501">Often, a mover has to turn around in animations. If it runs at constant speed, the</p>
+    <p class="ln l50t20" data-x="99" data-y="573">dependent objects usually have to move infinitely fast at those turns.</p>
+    <p class="ln l50t20" data-x="99" data-y="644">Is there a (canonical?) mover motion without such points?</p>
+  </div>
+</section>
+
+<section aria-label="Animation of Locus Curves">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">Animation of Locus Curves</p>
+    <p class="ln b50t20" data-x="99" data-y="296">Inspiration</p>
+    <p class="ln l50t20" data-x="99" data-y="368">Jürgen’s equilateral pentagon project.</p>
+    <p class="ln b50t20 fragment" data-fragment-index="1" data-x="99" data-y="501">Observation</p>
+    <p class="ln l50t20 fragment" data-fragment-index="1" data-x="99" data-y="573">For a locus, the real configuration space is only a curve.</p>
+    <p class="ln b50t20 fragment" data-fragment-index="2" data-x="99" data-y="706">Plan</p>
+    <p class="ln l50t20 fragment" data-fragment-index="2" data-x="99" data-y="779"><b>1. </b>Complexify: the configuration space becomes a Riemann surface.</p>
+    <p class="ln l50t20 fragment" data-fragment-index="2" data-x="99" data-y="852"><b>2. </b>Compute its geometry with the Neandertal method.</p>
+    <p class="ln l50t20 fragment" data-fragment-index="2" data-x="99" data-y="925"><b>3. </b>Move along a geodesic at constant speed.</p>
+    <img class="layer" data-src="fig/s05-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="Configuration Spaces">
+  <div class="stage">
+    <p class="ln b116t20" data-x="99" data-y="762">Configuration Spaces</p>
+  </div>
+</section>
+
+<section aria-label="Real Representation">
+  <div class="stage">
+    <p class="ln eq" data-x="1256" data-y="369" data-m="48" data-kw="450">\(\displaystyle P(\theta) := A + r_1 \begin{pmatrix}\cos\theta \\ \sin\theta\end{pmatrix}\)</p>
+    <p class="ln eq" data-x="1245" data-y="533" data-m="48" data-kw="469">\(\displaystyle Q(\varphi) := B + r_2 \begin{pmatrix}\cos\varphi \\ \sin\varphi\end{pmatrix}\)</p>
+    <img class="layer" data-src="fig/s07-0.svg" alt="">
+    <p class="ln eq" data-x="217" data-y="590" data-m="48" data-kw="30">\(\displaystyle A\)</p>
+    <p class="ln eq" data-x="819" data-y="590" data-m="48" data-kw="29">\(\displaystyle B\)</p>
+    <p class="ln eq" data-x="328" data-y="328" data-m="48" data-kw="30">\(\displaystyle P\)</p>
+    <p class="ln eq" data-x="656" data-y="287" data-m="48" data-kw="35">\(\displaystyle Q\)</p>
+    <p class="ln eq" data-x="514" data-y="611" data-m="48" data-kw="34">\(\displaystyle r_0\)</p>
+    <p class="ln eq" data-x="327" data-y="471" data-m="48" data-kw="34">\(\displaystyle r_1\)</p>
+    <p class="ln eq" data-x="740" data-y="433" data-m="48" data-kw="34">\(\displaystyle r_2\)</p>
+    <p class="ln eq" data-x="504" data-y="378" data-m="48" data-kw="24">\(\displaystyle d\)</p>
+    <p class="ln b85t20" data-x="99" data-y="171">Real Representation</p>
+    <p class="ln eq fragment" data-fragment-index="1" data-x="367" data-y="808" data-m="48" data-kw="1188">\(\displaystyle C_{\mathbb{R}} = \left\{ (\theta,\varphi) \in (\mathbb{R}/2\pi\mathbb{Z})^2 \colon \langle P(\theta)-Q(\varphi),\, P(\theta)-Q(\varphi)\rangle = d^2 \right\}\)</p>
+    <p class="ln l50t20 fragment" data-fragment-index="1" data-x="364" data-y="922" data-m="61.1">(It is possible to solve this equation for \(\displaystyle \varphi\) and obtain</p>
+    <p class="ln l50t20 fragment" data-fragment-index="1" data-x="364" data-y="1008" data-m="61.1">smooth reparametrizations of \(\displaystyle \theta\) using analytical methods.)</p>
+  </div>
+</section>
+
+<section aria-label="Real Representation">
+  <div class="stage">
+    <p class="ln eq" data-x="62" data-y="119" data-m="48" data-kw="1200">\(\displaystyle C_{\mathbb{R}} = \left\{ (\theta,\varphi) \in (\mathbb{R}/2\pi\mathbb{Z})^2 \colon \langle P(\theta)-Q(\varphi),\, P(\theta)-Q(\varphi)\rangle = d^2 \right\},\)</p>
+    <img class="layer" data-src="fig/s08-0.svg" alt="">
+    <img class="layer fragment" data-fragment-index="1" data-src="fig/s08-1.svg" alt="">
+    <img class="layer fragment" data-fragment-index="2" data-src="fig/s08-2.svg" alt="">
+    <p class="ln r48" data-x="1344" data-y="121" data-m="48">\(C_{\mathbb{R}} \cong S^1\), or \(S^1 \sqcup S^1\), or \(\varnothing\)</p>
+  </div>
+</section>
+
+<section aria-label="Complexification">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">Complexification</p>
+    <p class="ln l50t20" data-x="99" data-y="394">If we admit complex angles, the same equation defines a Riemann surface.</p>
+    <p class="ln l50" data-x="99" data-y="477" data-m="61.1">For every position of \(\displaystyle P\) (worth a full \(\displaystyle \mathbb{CP}^1\)), there are two positions of \(\displaystyle Q\)</p>
+    <p class="ln l50t20" data-x="99" data-y="552">which coincide at four positions.</p>
+    <p class="ln l50t20" data-x="99" data-y="623">I.e., we have two sheets over the sphere, glued along two slits.</p>
+    <p class="ln eq" data-x="356" data-y="282" data-m="48" data-kw="1197">\(\displaystyle C_{\mathbb{C}} = \left\{ (\theta,\varphi) \in (\mathbb{C}/2\pi\mathbb{Z})^2 \colon \langle P(\theta)-Q(\varphi),\, P(\theta)-Q(\varphi)\rangle = d^2 \right\},\)</p>
+    <img class="layer fragment" data-fragment-index="1" data-src="fig/s09-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="The Mapping Problem">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">The Mapping Problem</p>
+    <p class="ln l50t20" data-x="99" data-y="288" data-m="61.1">Find the conformal map \(\displaystyle g\) from a rectangle onto the mover space \(\displaystyle L\):</p>
+    <p class="ln l50t20" data-x="99" data-y="363">sides to sides, corners to marked points.</p>
+    <img class="layer" data-src="fig/s10-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="The Neandertal Method">
+  <div class="stage">
+    <p class="ln b116t20" data-x="99" data-y="762">The Neandertal Method</p>
+  </div>
+</section>
+
+<section aria-label="A Rectangle of Unknown Shape">
+  <div class="stage">
+    <p class="ln l50t40" data-x="97" data-y="542" data-m="61.1">Averaging and reflection do not see \(\displaystyle H\).</p>
+    <p class="ln l50t20" data-x="97" data-y="617">It is possible to reach a non-conformal equilibrium!</p>
+    <p class="ln b85" data-x="99" data-y="171">A Rectangle of Unknown Shape</p>
+    <img class="layer" data-src="fig/s25-0.svg" alt="">
+  </div>
+</section>
+
+<section aria-label="A Refined Method">
+  <div class="stage">
+    <p class="ln b85" data-x="99" data-y="171">A Refined Method</p>
+    <p class="ln l50" data-x="99" data-y="277" data-m="61.1"><b>1. </b>Equip the pixel with an aspect ratio \(\displaystyle 1:a\)</p>
+    <p class="ln eq" data-x="386" data-y="404" data-m="48" data-kw="374">\(\displaystyle a = \frac{H/N_y}{1/N_x} = H \cdot \frac{N_x}{N_y}\)</p>
+    <img class="layer" data-src="fig/s26-0.svg" alt="">
+    <p class="ln eq fragment" data-fragment-index="1" data-x="179" data-y="707" data-m="35" data-kw="789">\(\displaystyle g(z)\approx\frac{a^2\left(g(z+\delta)+g(z-\delta)\right)+g(z+ia\delta)+g(z-ia\delta)}{2a^2+2}\)</p>
+    <img class="layer fragment" data-fragment-index="1" data-src="fig/s26-1.svg" alt="">
+    <p class="ln l50t20 fragment" data-fragment-index="1" data-x="99" data-y="572"><b>2. </b>Replace the mean by a weighted centroid</p>
+    <p class="ln eq fragment" data-fragment-index="2" data-x="418" data-y="1000" data-m="48" data-kw="318">\(\displaystyle H \leftarrow H\cdot\left(\frac{\chi}{\chi^*}\right)^{\epsilon}\)</p>
+    <p class="ln l50t20 fragment" data-fragment-index="2" data-x="99" data-y="883" data-m="61.1"><b>3. </b>Update \(\displaystyle H\) after each iteration, depending on cross-ratio change</p>
+  </div>
+</section>
+
+<section aria-label="Outlook">
+  <div class="stage">
+    <p class="ln b85t20" data-x="99" data-y="171">Outlook</p>
+    <p class="ln b50" data-x="99" data-y="460">•</p>
+    <p class="ln l50t20" data-x="149" data-y="459">Finish plan: Move along configuration space path with constant speed.</p>
+    <p class="ln b50" data-x="99" data-y="531">•</p>
+    <p class="ln l50t20" data-x="149" data-y="531">Higher genus cases.</p>
+    <p class="ln b50" data-x="99" data-y="603">•</p>
+    <p class="ln l50t20" data-x="149" data-y="603">Non-equilateral pentagon linkage.</p>
+  </div>
+</section>

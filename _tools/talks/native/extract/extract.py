@@ -480,8 +480,10 @@ def main():
         # figure content: no text, no equations, no slide background, nothing in dropped regions
         fig = []; dropped = []
         for u in units:
-            if u["kind"] == "text" or (eq_block(u) and not is_white_fill(u)): continue
             bb = u["bbox"]
+            # a picture is never part of a formula, even if a formula is drawn inside the same page-sized clip
+            eb = None if u["kind"].startswith("Do:/Image") else eq_block(u)
+            if u["kind"] == "text" or (eb and not is_white_fill(u)): continue
             if bb[2] <= bb[0] or bb[3] <= bb[1]: continue
             if u["kind"] == "path:f" and bb[2] - bb[0] >= 1900 and bb[3] - bb[1] >= 1060: continue
             # fraction bars of a formula inside a text block: MathJax draws its own

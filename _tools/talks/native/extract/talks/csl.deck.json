@@ -1,0 +1,29 @@
+{
+ "slug": "configuration-spaces-of-loci",
+ "title": "Configuration Spaces of Loci",
+ "event": "Oberseminar Geometry & Topology, TUM",
+ "date": "November 2026",
+ "fonts": {
+  "sans": "hn",
+  "mono": "cn"
+ },
+ "slides": {},
+ "edits": [
+  [
+   "<section aria-label=\"Configuration Spaces of Loci\">\n  <div class=\"stage\">",
+   "<section aria-label=\"Configuration Spaces of Loci\">\n  <div class=\"stage\" style=\"background:#fbfcfb\">"
+  ],
+  [
+   "<section aria-label=\"Slide 8\">",
+   "<section aria-label=\"Real Representation\">"
+  ],
+  [
+   "    <p class=\"ln ri48\" data-x=\"1344\" data-y=\"121\" data-m=\"57.6\">\\(C\\)</p>\n    <p class=\"ln r34_1\" data-x=\"1374\" data-y=\"133\" data-m=\"40.9\">\\(\\mathrm{ℝ}\\)</p>\n    <p class=\"ln r48\" data-x=\"1413\" data-y=\"121\" data-m=\"57.6\">\\(≅\\)\\(S\\)</p>\n    <p class=\"ln r34_1\" data-x=\"1485\" data-y=\"104\" data-m=\"40.9\">\\(1\\)</p>\n    <p class=\"ln r48\" data-x=\"1503\" data-y=\"121\" data-m=\"57.6\">\\(,\\) or \\(S\\)</p>\n    <p class=\"ln r34_1\" data-x=\"1619\" data-y=\"104\" data-m=\"40.9\">\\(1\\)</p>\n    <p class=\"ln r48\" data-x=\"1647\" data-y=\"121\" data-m=\"57.6\">\\(⊔\\)\\(S\\)</p>\n    <p class=\"ln r34_1\" data-x=\"1714\" data-y=\"104\" data-m=\"40.9\">\\(1\\)</p>\n    <p class=\"ln r48\" data-x=\"1731\" data-y=\"121\" data-m=\"57.6\">\\(,\\) or \\(∅\\)</p>",
+   "    <p class=\"ln r48\" data-x=\"1344\" data-y=\"121\" data-m=\"48\">\\(C_{\\mathbb{R}} \\cong S^1\\), or \\(S^1 \\sqcup S^1\\), or \\(\\varnothing\\)</p>"
+  ],
+  [
+   "<p class=\"ln eq fragment\" data-fragment-index=\"1\" data-x=\"179\" data-y=\"676\"",
+   "<p class=\"ln eq fragment\" data-fragment-index=\"1\" data-x=\"179\" data-y=\"707\""
+  ]
+ ]
+}
