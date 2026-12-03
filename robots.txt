@@ -1,7 +1,9 @@
 # The homepage may be listed. Every other page asks search engines not to
 # list it (a noindex tag in the page). To see that tag they have to read
 # the page, so the large search engines may fetch the pages. A PDF or a
-# text file cannot carry the tag, so those they may not fetch.
+# text file cannot carry the tag, so those they may not fetch. The poster's
+# PDF is linked from its own page only (talks/cindy-in-cindy-poster/); its
+# old address is gone, and they may fetch that one to see so.
 User-agent: Googlebot
 User-agent: Bingbot
 User-agent: DuckDuckBot
@@ -11,6 +13,7 @@ User-agent: YandexBot
 Allow: /
 Disallow: /*.pdf$
 Disallow: /*.txt$
+Allow: /talks/cindy-in-cindy-poster.pdf$
 
 # No pictures or videos of the pages in image and video searches.
 User-agent: Googlebot-Image
@@ -30,10 +33,12 @@ User-agent: TelegramBot
 User-agent: WhatsApp
 Allow: /
 
-# Every other crawler: the homepage and what it needs to be shown, nothing else.
+# Every other crawler: the homepage and what it needs to be shown, nothing else
+# (and the poster's old address, to see that it is gone).
 User-agent: *
 Allow: /$
 Allow: /assets/
 Allow: /favicon
 Allow: /apple-touch-icon.png
+Allow: /talks/cindy-in-cindy-poster.pdf$
 Disallow: /
