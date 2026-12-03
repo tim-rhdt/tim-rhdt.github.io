@@ -152,6 +152,7 @@ const page = `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
   <title>${esc(meta.title)}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${esc(`Slides of the talk “${meta.title}” by ${meta.by || "Tim Reinhardt"} (${meta.event}, ${meta.date}).`)}">

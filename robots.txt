@@ -1,0 +1,39 @@
+# The homepage may be listed. Every other page asks search engines not to
+# list it (a noindex tag in the page). To see that tag they have to read
+# the page, so the large search engines may fetch the pages. A PDF or a
+# text file cannot carry the tag, so those they may not fetch.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: Slurp
+User-agent: YandexBot
+Allow: /
+Disallow: /*.pdf$
+Disallow: /*.txt$
+
+# No pictures or videos of the pages in image and video searches.
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+Allow: /favicon
+Allow: /apple-touch-icon.png
+Disallow: /
+
+# Link previews in messengers and social networks keep working.
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: LinkedInBot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: WhatsApp
+Allow: /
+
+# Every other crawler: the homepage and what it needs to be shown, nothing else.
+User-agent: *
+Allow: /$
+Allow: /assets/
+Allow: /favicon
+Allow: /apple-touch-icon.png
+Disallow: /
